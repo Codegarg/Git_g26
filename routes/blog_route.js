@@ -6,5 +6,10 @@ router.get('/getblogs', (req, res) => {
         blogs: []
     });
 });
-
-module.exports = router;
+router.get('/getoneBlog/', (req, res) => {
+    res.send({
+        success:true,
+        data:{title:"Single Blog"}
+    });
+});
+module.exports = router
