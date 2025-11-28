@@ -7,7 +7,7 @@ router.get('/getblogs', (req, res) => {
     });
 });
 router.get('/getoneBlog/', (req, res) => {
-    res.send({
+    res.json({
         success:true,
         data:{title:"Single Blog"}
     });
